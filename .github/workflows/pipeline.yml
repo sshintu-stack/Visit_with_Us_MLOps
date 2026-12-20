@@ -115,4 +115,4 @@ jobs:
         run: python src/smoke_test_app.py
       - name: Deployment note
         run: echo "Model pushed to main - Streamlit Community Cloud redeploys app.py automatically."
-Displaying pipeline.txt.
+
